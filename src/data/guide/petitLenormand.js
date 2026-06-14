@@ -1,0 +1,47 @@
+const petitLenormand = {
+  id: "petit-lenormand",
+  name: "Petit Lenormand (bộ)",
+  description: "36 lá oracle truyền thống, thông điệp ngắn và thực tế.",
+  sourceNote:
+    "Traditional 36-card Lenormand structure. Guide text is newly written for this demo.",
+  cards: [
+    { id: "lenormand-01", name: "Rider", text: "Something is coming toward you. Stay open to messages, updates, and new movement." },
+    { id: "lenormand-02", name: "Clover", text: "A small window of luck is opening. Take the chance while it is still fresh." },
+    { id: "lenormand-03", name: "Ship", text: "You are being pulled beyond the familiar. Growth may require distance from the old." },
+    { id: "lenormand-04", name: "House", text: "Return to what gives you stability. A strong foundation matters more than speed." },
+    { id: "lenormand-05", name: "Tree", text: "This situation needs patience. What is real will grow slowly and deeply." },
+    { id: "lenormand-06", name: "Clouds", text: "Not everything is clear yet. Avoid making fear-based conclusions while the view is foggy." },
+    { id: "lenormand-07", name: "Snake", text: "There may be a hidden complication. Move wisely, not impulsively." },
+    { id: "lenormand-08", name: "Coffin", text: "Something has reached its natural ending. Let the old form close so the next one can begin." },
+    { id: "lenormand-09", name: "Bouquet", text: "A kind gesture, offer, or moment of recognition may arrive. Receive it without suspicion." },
+    { id: "lenormand-10", name: "Scythe", text: "A clean cut may be needed. Delaying the decision can make it sharper later." },
+    { id: "lenormand-11", name: "Whip", text: "Notice what keeps repeating. The pattern will continue until your response changes." },
+    { id: "lenormand-12", name: "Birds", text: "Too many voices may be creating stress. Listen carefully, but do not absorb every fear." },
+    { id: "lenormand-13", name: "Child", text: "Start small. You do not need to master the whole path before taking the first step." },
+    { id: "lenormand-14", name: "Fox", text: "Be smart about your next move. Protect your interests and read the fine print." },
+    { id: "lenormand-15", name: "Bear", text: "Your strength is larger than you are admitting. Stand in your authority." },
+    { id: "lenormand-16", name: "Stars", text: "Keep your eyes on the bigger vision. You are being guided beyond the current moment." },
+    { id: "lenormand-17", name: "Stork", text: "A shift is happening. Let the change carry you into a better position." },
+    { id: "lenormand-18", name: "Dog", text: "Support is available. Trust the people who have shown consistency through action." },
+    { id: "lenormand-19", name: "Tower", text: "A system, rule, or institution may be influencing the situation. Know where the boundaries are." },
+    { id: "lenormand-20", name: "Garden", text: "Put yourself where people can see you. The next opportunity may come through community or exposure." },
+    { id: "lenormand-21", name: "Mountain", text: "There is an obstacle, but not necessarily a permanent one. Slow progress is still progress." },
+    { id: "lenormand-22", name: "Crossroads", text: "You are standing before more than one path. Choose consciously instead of drifting." },
+    { id: "lenormand-23", name: "Mice", text: "Something is draining your energy little by little. Address the leak before it grows." },
+    { id: "lenormand-24", name: "Heart", text: "Follow what feels sincere, but do not confuse intensity with truth." },
+    { id: "lenormand-25", name: "Ring", text: "A commitment or agreement is central now. Be clear about what you are saying yes to." },
+    { id: "lenormand-26", name: "Book", text: "There is more to learn. The missing information may change how you see the whole situation." },
+    { id: "lenormand-27", name: "Letter", text: "Pay attention to written communication. A message, document, or application may matter." },
+    { id: "lenormand-28", name: "Man", text: "A specific person or direct action may be relevant. Look at behavior, not assumptions." },
+    { id: "lenormand-29", name: "Woman", text: "A specific person or intuitive presence may be relevant. Notice what is being felt but not said." },
+    { id: "lenormand-30", name: "Lily", text: "Choose the mature response. Peace may come from restraint, not reaction." },
+    { id: "lenormand-31", name: "Sun", text: "Clarity and success are possible. Let yourself be seen without apologizing for your light." },
+    { id: "lenormand-32", name: "Moon", text: "Your inner knowing matters. Recognition may come when you honor your emotional truth." },
+    { id: "lenormand-33", name: "Key", text: "The solution is available. Look for the door that opens cleanly, not the one you must force." },
+    { id: "lenormand-34", name: "Fish", text: "Money and resources are part of the answer. Think in terms of flow, not fear." },
+    { id: "lenormand-35", name: "Anchor", text: "Stay steady. Long-term security is built through consistency, not panic." },
+    { id: "lenormand-36", name: "Cross", text: "This is a heavy lesson, but not a meaningless one. Carry only what is truly yours." }
+  ]
+};
+
+export default petitLenormand;

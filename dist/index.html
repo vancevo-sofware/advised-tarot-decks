@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarot Random Draw - Trải Nghiệm Rút Bài Cổ Điển</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Trải nghiệm rút bài Tarot & Guide online. Chọn bộ bài yêu thích, nhập câu hỏi và nhận thông điệp ngẫu nhiên với giao diện huyền bí, đẹp mắt.">
+  <meta name="keywords" content="tarot, random draw, rut bai tarot, oracle, runes, i ching, bo bai tarot">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <script type="module" crossorigin src="/assets/index-Ck5g5A2F.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-PQ6OAp8H.css">
+</head>
+<body>
+  <!-- Ambient background elements -->
+  <div class="stars-bg"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <main class="container">
+    <!-- Header -->
+    <header class="app-header">
+      <h1 class="logo-text">Tarot Random Draw</h1>
+      <p class="subtitle">Tìm kiếm thông điệp từ vũ trụ qua các bộ bài cổ điển</p>
+    </header>
+
+    <!-- Setup View (Input & Deck Selection) -->
+    <section id="setup-view" class="view-panel active">
+      <div class="card-panel glass-panel">
+        <h2 class="panel-title">1. Câu Hỏi Của Bạn</h2>
+        <div class="input-group">
+          <input type="text" id="question-input" placeholder="Hãy tập trung và nhập câu hỏi của bạn tại đây... (Ví dụ: Định hướng sự nghiệp của tôi sắp tới?)" autocomplete="off">
+          <span class="input-focus-line"></span>
+        </div>
+      </div>
+
+      <div class="deck-selection-section">
+        <!-- Tarot Selection -->
+        <div class="card-panel glass-panel">
+          <h2 class="panel-title">2. Chọn Bộ Bài Tarot</h2>
+          <div id="tarot-decks-grid" class="decks-grid">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- Guide Selection -->
+        <div class="card-panel glass-panel">
+          <h2 class="panel-title">3. Chọn Bộ Bài Guide</h2>
+          <div id="guide-decks-grid" class="decks-grid">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Action -->
+      <div class="action-bar">
+        <button id="draw-btn" class="btn btn-primary btn-glow">
+          <span class="btn-text">BẮT ĐẦU RÚT BÀI</span>
+          <span class="btn-ripple"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Results View (Animated Draw & Result Display) -->
+    <section id="result-view" class="view-panel">
+      <!-- Info Header -->
+      <div class="reading-summary glass-panel">
+        <div class="summary-item">
+          <span class="summary-label">Câu hỏi:</span>
+          <span id="summary-question" class="summary-val">Đang tải...</span>
+        </div>
+        <div class="summary-decks">
+          <div class="summary-item">
+            <span class="summary-label">Tarot:</span>
+            <span id="summary-tarot-deck" class="summary-val">...</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Guide:</span>
+            <span id="summary-guide-deck" class="summary-val">...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarot Cards Spread -->
+      <div class="spread-section">
+        <h3 class="spread-title">Kết Quả Rút Tarot (4 Piles)</h3>
+        <p class="spread-subtitle">Chọn từng lá bài bên dưới để lật mở thông điệp</p>
+        <div id="tarot-cards-spread" class="cards-spread-grid">
+          <!-- 4 Tarot Card placeholders -->
+          <div class="card-container" data-index="0">
+            <div class="card-inner">
+              <div class="card-back">
+                <div class="card-back-pattern"></div>
+                <div class="pile-number">Pile 1</div>
+              </div>
+              <div class="card-front">
+                <div class="card-header">Pile 1</div>
+                <div class="card-body">
+                  <div class="card-symbol-placeholder">🔮</div>
+                  <h4 class="card-name">...</h4>
+                  <span class="card-orientation-badge">...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-container" data-index="1">
+            <div class="card-inner">
+              <div class="card-back">
+                <div class="card-back-pattern"></div>
+                <div class="pile-number">Pile 2</div>
+              </div>
+              <div class="card-front">
+                <div class="card-header">Pile 2</div>
+                <div class="card-body">
+                  <div class="card-symbol-placeholder">🔮</div>
+                  <h4 class="card-name">...</h4>
+                  <span class="card-orientation-badge">...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-container" data-index="2">
+            <div class="card-inner">
+              <div class="card-back">
+                <div class="card-back-pattern"></div>
+                <div class="pile-number">Pile 3</div>
+              </div>
+              <div class="card-front">
+                <div class="card-header">Pile 3</div>
+                <div class="card-body">
+                  <div class="card-symbol-placeholder">🔮</div>
+                  <h4 class="card-name">...</h4>
+                  <span class="card-orientation-badge">...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-container" data-index="3">
+            <div class="card-inner">
+              <div class="card-back">
+                <div class="card-back-pattern"></div>
+                <div class="pile-number">Pile 4</div>
+              </div>
+              <div class="card-front">
+                <div class="card-header">Pile 4</div>
+                <div class="card-body">
+                  <div class="card-symbol-placeholder">🔮</div>
+                  <h4 class="card-name">...</h4>
+                  <span class="card-orientation-badge">...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Guide Card Reveal -->
+      <div class="guide-section">
+        <h3 class="spread-title">Pile Guide</h3>
+        <p class="spread-subtitle">Thông điệp chỉ dẫn tổng quan từ vũ trụ</p>
+        <div id="guide-card-container" class="guide-card-container">
+          <div class="guide-card-inner">
+            <div class="guide-card-back">
+              <div class="card-back-pattern"></div>
+              <div class="guide-text-prompt">Chạm để nhận Chỉ dẫn</div>
+            </div>
+            <div class="guide-card-front">
+              <div class="guide-symbol" id="guide-reveal-symbol"></div>
+              <div class="guide-card-content">
+                <h4 id="guide-reveal-name" class="guide-name">...</h4>
+                <p id="guide-reveal-text" class="guide-text">...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Control Buttons -->
+      <div class="result-actions">
+        <button id="reset-btn" class="btn btn-secondary">Rút Lại</button>
+        <button id="copy-btn" class="btn btn-gold btn-glow">Sao Chép Kết Quả</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Tarot Random Draw &copy; 2026. Một thiết kế tinh tế và huyền bí dành riêng cho bạn.</p>
+  </footer>
+
+</body>
+</html>
